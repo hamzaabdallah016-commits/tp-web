@@ -1,0 +1,74 @@
+/* ===== Page d'accueil du TP ===== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.5;
+  color: #10203a;
+  background-color: #ffffff;
+}
+
+/* ----- En-tête ----- */
+.logo {
+  width: 11rem;
+  height: auto;
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: 2.75rem;
+  line-height: 1.1;
+  margin-bottom: 0.75rem;
+}
+
+.entete p {
+  color: #4a5a75;
+}
+
+/* ----- Liste des projets ----- */
+h2 {
+  margin: 3rem 0 1rem;
+  font-size: 1.25rem;
+}
+
+.liste-projets {
+  list-style: none;
+  border-top: 1px solid #d5deea;
+}
+
+.liste-projets a {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  padding: 1.1rem 0.75rem;
+  border-bottom: 1px solid #d5deea;
+  color: inherit;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.liste-projets a:hover,
+.liste-projets a:focus-visible {
+  background-color: #0b63b0;
+  color: #ffffff;
+}
+
+.liste-projets strong {
+  font-size: 1.1rem;
+}
+
+/* ----- Pied de page ----- */
+footer {
+  margin-top: 3rem;
+  font-size: 0.9rem;
+  color: #4a5a75;
+}

@@ -1,0 +1,135 @@
+/* ===== Convertisseur d'unités ===== */
+
+:root {
+  --violet: #4b3bb3;
+  --violet-fonce: #2a1f73;
+  --texte: #1c1836;
+  --texte-doux: #5a5675;
+  --bordure: #8d88ab;
+  --rouge: #b3261e;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.5;
+  color: var(--texte);
+  background-color: #ffffff;
+}
+
+h1 {
+  margin-bottom: 2rem;
+  font-size: clamp(2rem, 7vw, 2.75rem);
+  line-height: 1.1;
+}
+
+/* ----- Formulaire ----- */
+.champ {
+  margin-bottom: 1.25rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: 600;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 0.75rem 0.9rem;
+  font: inherit;
+  color: var(--texte);
+  background-color: #ffffff;
+  border: 1px solid var(--bordure);
+  border-radius: 0.5rem;
+}
+
+#valeur {
+  font-size: 1.5rem;
+}
+
+/* Grid : unité de départ, bouton, unité d'arrivée */
+.unites {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: end;
+  gap: 1rem;
+}
+
+#inverser {
+  margin-bottom: 1.25rem;
+  padding: 0.75rem 1rem;
+  font: inherit;
+  font-weight: 600;
+  color: var(--violet);
+  background-color: #ecebfa;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+#inverser:hover {
+  border-color: var(--violet);
+}
+
+.erreur {
+  color: var(--rouge);
+}
+
+/* ----- Résultat ----- */
+.zone-resultat {
+  min-height: 8.5rem;
+  margin-top: 1rem;
+  padding: 1.5rem;
+  color: #ffffff;
+  background-color: var(--violet-fonce);
+  border-radius: 0.75rem;
+}
+
+h2 {
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.resultat {
+  font-size: clamp(1.5rem, 6vw, 2.25rem);
+  font-weight: 600;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+/* ----- Pied de page ----- */
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  margin-top: 4rem;
+  font-size: 0.9rem;
+}
+
+footer img {
+  width: 7rem;
+  height: auto;
+}
+
+footer a {
+  color: var(--violet);
+}
+
+/* ----- Mobile : les unités passent l'une sous l'autre ----- */
+@media (max-width: 36rem) {
+  .unites {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

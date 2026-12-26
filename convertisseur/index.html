@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Convertisseur de longueurs, de masses et de températures.">
+  <title>Convertisseur d'unités – Hamza Abdallah</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <h1>Convertisseur d'unités</h1>
+  </header>
+
+  <main>
+    <form id="formulaire">
+      <div class="champ">
+        <label for="categorie">Catégorie</label>
+        <select id="categorie">
+          <option value="longueur">Longueur</option>
+          <option value="masse">Masse</option>
+          <option value="temperature">Température</option>
+        </select>
+      </div>
+
+      <div class="champ">
+        <label for="valeur">Valeur à convertir</label>
+        <input type="text" id="valeur" inputmode="decimal" value="1" autocomplete="off" aria-describedby="erreur">
+        <p id="erreur" class="erreur" role="alert"></p>
+      </div>
+
+      <!-- Les options des unités sont ajoutées par script.js -->
+      <div class="unites">
+        <div class="champ">
+          <label for="unite-depart">De</label>
+          <select id="unite-depart"></select>
+        </div>
+        <button type="button" id="inverser">⇄ Inverser</button>
+        <div class="champ">
+          <label for="unite-arrivee">Vers</label>
+          <select id="unite-arrivee"></select>
+        </div>
+      </div>
+    </form>
+
+    <section class="zone-resultat" aria-labelledby="titre-resultat">
+      <h2 id="titre-resultat">Résultat</h2>
+      <p id="resultat" class="resultat" role="status"></p>
+    </section>
+  </main>
+
+  <footer>
+    <img src="../images/logo-esen.png" alt="Logo de l'ESEN" width="360" height="174">
+    <p>Hamza Abdallah, projet académique</p>
+    <a href="../index.html">Tous mes projets</a>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,209 @@
+/* ===== To-Do List ===== */
+
+:root {
+  --vert: #17694a;
+  --vert-clair: #e3f1ea;
+  --texte: #15291f;
+  --texte-doux: #52655b;
+  --bordure: #c5d6cc;
+  --rouge: #b3261e;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.5;
+  color: var(--texte);
+  background-color: #ffffff;
+}
+
+/* ----- En-tête ----- */
+header {
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: 2.75rem;
+  line-height: 1.1;
+}
+
+#compteur {
+  margin-top: 0.4rem;
+  font-size: 1.1rem;
+  color: var(--vert);
+}
+
+/* ----- Ajout d'une tâche ----- */
+.ajout {
+  padding: 1.25rem;
+  background-color: var(--vert-clair);
+  border-radius: 0.75rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.ligne-ajout {
+  display: flex;
+  gap: 0.6rem;
+}
+
+input[type="text"] {
+  flex: 1;
+  min-width: 0;
+  padding: 0.7rem 0.9rem;
+  font: inherit;
+  color: var(--texte);
+  background-color: #ffffff;
+  border: 1px solid var(--texte-doux);
+  border-radius: 0.5rem;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.ligne-ajout button {
+  padding: 0.7rem 1.25rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: var(--vert);
+  border: none;
+  border-radius: 0.5rem;
+}
+
+.ligne-ajout button:hover {
+  background-color: #0f4f37;
+}
+
+.erreur {
+  font-size: 0.9rem;
+  color: var(--rouge);
+}
+
+/* ----- Filtres ----- */
+.filtres {
+  display: flex;
+  gap: 1.25rem;
+  margin: 1.75rem 0 0.5rem;
+}
+
+.filtres button {
+  padding: 0.4rem 0;
+  color: var(--texte-doux);
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+}
+
+.filtres button[aria-pressed="true"] {
+  font-weight: 600;
+  color: var(--vert);
+  border-bottom-color: var(--vert);
+}
+
+/* ----- Liste des tâches ----- */
+.liste-taches {
+  list-style: none;
+}
+
+.tache {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--bordure);
+}
+
+.tache input[type="checkbox"] {
+  flex-shrink: 0;
+  width: 1.3rem;
+  height: 1.3rem;
+  accent-color: var(--vert);
+  cursor: pointer;
+}
+
+.texte-tache {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.tache.terminee .texte-tache {
+  color: var(--texte-doux);
+  text-decoration: line-through;
+}
+
+.tache button {
+  padding: 0.35rem 0.5rem;
+  font-size: 0.9rem;
+  color: var(--texte-doux);
+  background: none;
+  border: none;
+  text-decoration: underline;
+}
+
+.tache .supprimer {
+  color: var(--rouge);
+}
+
+.liste-vide {
+  padding: 2rem 0;
+  color: var(--texte-doux);
+}
+
+/* L'attribut hidden doit toujours masquer l'élément */
+[hidden] {
+  display: none;
+}
+
+/* ----- Pied de page ----- */
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  margin-top: 4rem;
+  font-size: 0.9rem;
+}
+
+footer img {
+  width: 7rem;
+  height: auto;
+}
+
+footer a {
+  color: var(--vert);
+}
+
+/* ----- Mobile ----- */
+@media (max-width: 30rem) {
+  body {
+    padding-top: 2rem;
+  }
+
+  .tache {
+    flex-wrap: wrap;
+  }
+
+  /* Le texte prend la première ligne, les boutons passent dessous */
+  .texte-tache {
+    flex-basis: 75%;
+  }
+
+  .modifier {
+    margin-left: 1.6rem;
+  }
+}

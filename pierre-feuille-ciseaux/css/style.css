@@ -1,0 +1,180 @@
+/* ===== Pierre–Feuille–Ciseaux ===== */
+
+:root {
+  --jaune: #ffd23f;
+  --noir: #1d1a12;
+  --blanc: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--noir);
+  background-color: var(--jaune);
+}
+
+h1 {
+  font-size: clamp(2rem, 7vw, 3.25rem);
+  line-height: 1.1;
+}
+
+h2 {
+  font-size: 1.1rem;
+}
+
+/* ----- Les deux joueurs côte à côte ----- */
+.arene {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.joueur {
+  padding: 1.25rem;
+  background-color: var(--blanc);
+  border-radius: 1rem;
+}
+
+.score {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.main-jouee {
+  font-size: 4.5rem;
+  line-height: 1.3;
+}
+
+/* Animation lancée à chaque manche (classe ajoutée par JavaScript) */
+.main-jouee.animee {
+  animation: secouer 0.4s;
+}
+
+@keyframes secouer {
+  0% { transform: translateY(0); }
+  30% { transform: translateY(-1.25rem) rotate(-10deg); }
+  60% { transform: translateY(0.4rem) rotate(8deg); }
+  100% { transform: translateY(0); }
+}
+
+/* ----- Message de résultat ----- */
+.message {
+  min-height: 3.5rem;
+  margin: 1.5rem 0 0.5rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+/* ----- Boutons ----- */
+button {
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.choix {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.choix button {
+  flex: 1;
+  padding: 0.9rem 0.5rem;
+  color: var(--blanc);
+  background-color: var(--noir);
+  border: none;
+  border-radius: 1rem;
+  transition: transform 0.2s;
+}
+
+.choix button:hover {
+  transform: translateY(-0.25rem);
+}
+
+.choix button:disabled {
+  opacity: 0.4;
+  transform: none;
+  cursor: not-allowed;
+}
+
+.choix span {
+  display: block;
+  font-size: 2.25rem;
+  line-height: 1.3;
+}
+
+.rejouer {
+  margin-top: 1.25rem;
+  padding: 0.6rem 1.5rem;
+  color: var(--noir);
+  background: none;
+  border: 2px solid var(--noir);
+  border-radius: 1rem;
+}
+
+.rejouer:hover {
+  color: var(--blanc);
+  background-color: var(--noir);
+}
+
+/* ----- Historique ----- */
+.historique {
+  margin-top: 2.5rem;
+  text-align: left;
+}
+
+.historique li {
+  margin-left: 1.5rem;
+  padding: 0.3rem 0;
+}
+
+/* ----- Pied de page ----- */
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+}
+
+footer img {
+  width: 7.5rem;
+  height: auto;
+  padding: 0.5rem;
+  background-color: var(--blanc);
+  border-radius: 0.5rem;
+}
+
+footer a {
+  color: var(--noir);
+}
+
+/* ----- Mobile ----- */
+@media (max-width: 30rem) {
+  .joueur {
+    padding: 0.9rem 0.5rem;
+  }
+
+  .main-jouee {
+    font-size: 3.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .main-jouee.animee {
+    animation: none;
+  }
+}

@@ -1,0 +1,353 @@
+/* ===== Restaurant Sel & Zitoun ===== */
+
+:root {
+  --mer: #0d4a56;
+  --mer-fonce: #08343d;
+  --citron: #f7d046;
+  --fond: #ffffff;
+  --fond-doux: #e9f3f2;
+  --texte: #12292e;
+  --texte-doux: #47616a;
+  --rouge: #b3261e;
+  --titre: Georgia, "Times New Roman", serif;
+}
+
+/* ----- Base ----- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.6;
+  color: var(--texte);
+  background-color: var(--fond);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2 {
+  font-family: var(--titre);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+h2 {
+  font-size: 2.5rem;
+}
+
+.bouton {
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  font: inherit;
+  font-weight: 600;
+  color: var(--mer-fonce);
+  background-color: var(--citron);
+  border: none;
+  border-radius: 2rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.bouton:hover {
+  background-color: #ffe27a;
+}
+
+/* ----- En-tête et menu ----- */
+.entete {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 5%;
+  color: #ffffff;
+  background-color: var(--mer-fonce);
+}
+
+.marque {
+  font-family: var(--titre);
+  font-size: 1.5rem;
+  color: inherit;
+  text-decoration: none;
+}
+
+.menu {
+  display: flex;
+  gap: 2rem;
+}
+
+.menu a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: var(--citron);
+}
+
+/* Trois traits du bouton hamburger, cachés sur grand écran */
+.bouton-menu {
+  display: none;
+  padding: 0.6rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.bouton-menu span {
+  display: block;
+  width: 1.6rem;
+  height: 3px;
+  margin: 5px 0;
+  background-color: #ffffff;
+}
+
+/* ----- Accueil ----- */
+.accueil {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 2rem;
+  padding: 3rem 5%;
+  color: #ffffff;
+  background-color: var(--mer);
+  overflow: hidden;
+}
+
+.accueil h1 {
+  font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+}
+
+.accueil p {
+  max-width: 28rem;
+  margin: 1.25rem 0 2rem;
+  font-size: 1.15rem;
+}
+
+/* L'assiette dépasse un peu du bord droit */
+.accueil img {
+  width: 115%;
+  max-width: 42rem;
+}
+
+/* ----- La carte ----- */
+.carte {
+  padding: 5rem 5%;
+}
+
+.grille-plats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.plat {
+  padding: 1.5rem;
+  background-color: var(--fond-doux);
+  border-radius: 1rem;
+  transition: background-color 0.3s;
+}
+
+.plat img {
+  width: 75%;
+  margin: 0 auto 1rem;
+  transition: transform 0.4s;
+}
+
+/* Effet au survol : la carte change de couleur, l'assiette tourne */
+.plat:hover {
+  background-color: #d3e7e5;
+}
+
+.plat:hover img {
+  transform: rotate(12deg) scale(1.06);
+}
+
+.plat h3 {
+  font-size: 1.25rem;
+}
+
+.plat p {
+  color: var(--texte-doux);
+}
+
+.plat .prix {
+  margin-top: 0.5rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--mer);
+}
+
+/* ----- À propos ----- */
+.a-propos {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+  padding: 5rem 5%;
+  background-color: var(--citron);
+}
+
+.a-propos p {
+  max-width: 40rem;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+/* ----- Réservation ----- */
+.reservation {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+  padding: 5rem 5%;
+}
+
+.reservation form {
+  max-width: 32rem;
+}
+
+.champ {
+  margin-bottom: 1.1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 0.75rem 0.9rem;
+  font: inherit;
+  color: var(--texte);
+  background-color: #ffffff;
+  border: 1px solid var(--texte-doux);
+  border-radius: 0.5rem;
+}
+
+.erreur {
+  font-size: 0.9rem;
+  color: var(--rouge);
+}
+
+.confirmation {
+  margin-top: 1rem;
+  font-weight: 600;
+  color: var(--mer);
+}
+
+/* ----- Pied de page ----- */
+.pied {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem 4rem;
+  padding: 3rem 5%;
+  color: #ffffff;
+  background-color: var(--mer-fonce);
+}
+
+.pied h2 {
+  margin-bottom: 0.75rem;
+  font-size: 1.35rem;
+}
+
+.pied address {
+  font-style: normal;
+}
+
+.pied img {
+  width: 8rem;
+  margin-bottom: 0.75rem;
+  padding: 0.5rem;
+  background-color: #ffffff;
+  border-radius: 0.5rem;
+}
+
+.pied a {
+  color: var(--citron);
+}
+
+/* ----- Tablette ----- */
+@media (max-width: 60rem) {
+  .grille-plats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ----- Mobile ----- */
+@media (max-width: 45rem) {
+  .bouton-menu {
+    display: block;
+  }
+
+  /* Le menu est caché, la classe « ouvert » l'affiche */
+  .menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    background-color: var(--mer-fonce);
+  }
+
+  .menu.ouvert {
+    display: flex;
+  }
+
+  .menu a {
+    padding: 1rem 5%;
+    border-top: 1px solid var(--mer);
+  }
+
+  .accueil,
+  .a-propos,
+  .reservation {
+    grid-template-columns: 1fr;
+  }
+
+  .accueil img {
+    width: 85%;
+    margin: 0 auto;
+  }
+
+  .carte,
+  .a-propos,
+  .reservation {
+    padding: 3rem 5%;
+  }
+}
+
+@media (max-width: 32rem) {
+  .grille-plats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .plat img {
+    transition: none;
+  }
+}

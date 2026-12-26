@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jeu Pierre–Feuille–Ciseaux contre l'ordinateur.">
+  <title>Pierre–Feuille–Ciseaux – Hamza Abdallah</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <h1>Pierre, feuille, ciseaux</h1>
+    <p>Le premier à 5 points gagne la partie.</p>
+  </header>
+
+  <main>
+    <!-- Scores et choix des deux joueurs -->
+    <section class="arene" aria-label="Manche en cours">
+      <article class="joueur">
+        <h2>Vous</h2>
+        <p id="score-joueur" class="score">0</p>
+        <p id="main-joueur" class="main-jouee">❔</p>
+      </article>
+      <article class="joueur">
+        <h2>Ordinateur</h2>
+        <p id="score-ordinateur" class="score">0</p>
+        <p id="main-ordinateur" class="main-jouee">❔</p>
+      </article>
+    </section>
+
+    <p id="message" class="message" role="status">Choisissez votre coup.</p>
+
+    <section class="choix" aria-label="Choisir un coup">
+      <button type="button" data-coup="pierre"><span aria-hidden="true">✊</span> Pierre</button>
+      <button type="button" data-coup="feuille"><span aria-hidden="true">✋</span> Feuille</button>
+      <button type="button" data-coup="ciseaux"><span aria-hidden="true">✌️</span> Ciseaux</button>
+    </section>
+
+    <button type="button" id="rejouer" class="rejouer">Réinitialiser</button>
+
+    <section class="historique">
+      <h2>Historique des manches</h2>
+      <ol id="liste-manches"></ol>
+    </section>
+  </main>
+
+  <footer>
+    <img src="../images/logo-esen.png" alt="Logo de l'ESEN" width="360" height="174">
+    <p>Hamza Abdallah, projet académique</p>
+    <a href="../index.html">Tous mes projets</a>
+  </footer>
+
+</body>
+</html>

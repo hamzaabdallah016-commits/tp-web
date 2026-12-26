@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CV de Hamza Abdallah, étudiant à l'ESEN, designer UI/UX et développeur web.">
+  <title>Hamza Abdallah – CV / Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- Barre de navigation -->
+  <nav class="navigation" aria-label="Navigation principale">
+    <ul>
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#formation">Formation</a></li>
+      <li><a href="#experiences">Expériences</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="bouton-theme" class="bouton-theme" type="button">Mode sombre</button>
+  </nav>
+
+  <!-- En-tête : photo et présentation -->
+  <header id="accueil" class="presentation">
+    <img class="photo" src="images/photo-hamza.jpg" alt="Photo de Hamza Abdallah" width="520" height="520">
+    <div>
+      <h1>Hamza Abdallah</h1>
+      <p class="metier">Designer UI/UX junior et développeur web</p>
+      <p>
+        Étudiant en 2ème année d'informatique de gestion à l'ESEN, je conçois des interfaces
+        web belles, simples et utiles, de la maquette à la mise en ligne. Mon objectif :
+        devenir développeur web senior.
+      </p>
+      <p class="liens">
+        <a class="bouton" href="#contact">Me contacter</a>
+        <a href="https://github.com/hamzaabdallah016-commits" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/hamza-abdallah-59117b455/" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="formation">
+      <h2>Formation</h2>
+      <div class="contenu">
+        <article class="etape">
+          <img class="logo-esen" src="../images/logo-esen.png" alt="Logo de l'ESEN" width="360" height="174">
+          <h3>Business Information Systems (BIS), 2ème année</h3>
+          <p class="lieu">ESEN, Université de la Manouba</p>
+          <p>Systèmes d'information, bases de données, SQL et analyse des besoins.</p>
+        </article>
+        <article class="etape">
+          <h3>Développement web full-stack</h3>
+          <p class="lieu">GoMyCode</p>
+          <p>React, TypeScript, MongoDB et Mongoose.</p>
+        </article>
+        <article class="etape">
+          <h3>Baccalauréat Informatique</h3>
+          <p class="lieu">Lycée</p>
+          <p>Algorithmique, HTML5, CSS3 et premières pages web.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experiences">
+      <h2>Expériences</h2>
+      <div class="contenu">
+        <article class="etape">
+          <h3>UI/UX et création visuelle</h3>
+          <p class="lieu">Torkhani Media</p>
+          <p>Conception d'interfaces et de visuels : hiérarchie visuelle et identité de marque.</p>
+        </article>
+        <article class="etape">
+          <h3>Conception et développement de Business OS</h3>
+          <p class="lieu">Projet personnel</p>
+          <p>De l'idée à la mise en ligne : produit, interface et code.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="competences">
+      <h2>Compétences</h2>
+      <!-- Les groupes apparaissent au défilement (voir script.js) -->
+      <div class="contenu grille-competences">
+        <article class="competence">
+          <h3>Développement</h3>
+          <ul>
+            <li>HTML5 et CSS3</li>
+            <li>JavaScript et TypeScript</li>
+            <li>React</li>
+          </ul>
+        </article>
+        <article class="competence">
+          <h3>Design</h3>
+          <ul>
+            <li>UI/UX design</li>
+            <li>Figma et prototypage</li>
+            <li>Design responsive</li>
+          </ul>
+        </article>
+        <article class="competence">
+          <h3>Données et outils</h3>
+          <ul>
+            <li>SQL et MongoDB</li>
+            <li>Supabase</li>
+            <li>Git et GitHub</li>
+          </ul>
+        </article>
+        <article class="competence">
+          <h3>Langues</h3>
+          <ul>
+            <li>Arabe</li>
+            <li>Français</li>
+            <li>Anglais</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projets">
+      <h2>Projets</h2>
+      <div class="contenu grille-projets">
+        <article class="projet">
+          <img src="images/business-os.webp" alt="Tableau de bord de Business OS" width="1315" height="591">
+          <h3>Business OS</h3>
+          <p>Un espace de travail tout-en-un pour les PME : ventes, projets, documents et messagerie.</p>
+          <a href="https://trybusinessos.app" target="_blank" rel="noopener">Voir Business OS</a>
+        </article>
+        <article class="projet">
+          <img src="images/al-bashir-academy.webp" alt="Page d'accueil d'Al Bashir Academy" width="1315" height="591">
+          <h3>Al Bashir Academy</h3>
+          <p>Une académie en ligne pour apprendre le Coran, avec une interface en arabe.</p>
+          <a href="https://albechiracademy.com" target="_blank" rel="noopener">Voir Al Bashir Academy</a>
+        </article>
+        <article class="projet">
+          <h3>Site d'un cabinet dentaire</h3>
+          <p>Présentation du praticien et des soins, informations pratiques et prise de contact.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <!-- novalidate : la validation est faite par script.js -->
+      <form id="formulaire-contact" class="contenu formulaire" novalidate>
+        <div class="champ">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" autocomplete="name" aria-describedby="erreur-nom">
+          <p id="erreur-nom" class="erreur"></p>
+        </div>
+        <div class="champ">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" autocomplete="email" aria-describedby="erreur-email">
+          <p id="erreur-email" class="erreur"></p>
+        </div>
+        <div class="champ">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" aria-describedby="erreur-message"></textarea>
+          <p id="erreur-message" class="erreur"></p>
+        </div>
+        <button class="bouton" type="submit">Envoyer</button>
+        <p id="confirmation" class="confirmation" role="status"></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="pied">
+    <img class="logo-esen" src="../images/logo-esen.png" alt="Logo de l'ESEN" width="360" height="174">
+    <p>Hamza Abdallah, projet académique ESEN 2026–2027</p>
+    <a href="../index.html">Tous mes projets</a>
+  </footer>
+
+  <button id="bouton-haut" class="bouton-haut" type="button">↑ Haut</button>
+
+</body>
+</html>

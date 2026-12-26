@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Application de gestion de tâches en JavaScript.">
+  <title>To-Do List – Hamza Abdallah</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <h1>Mes tâches</h1>
+    <p id="compteur" role="status"></p>
+  </header>
+
+  <main>
+    <form id="formulaire-tache" class="ajout">
+      <label for="nouvelle-tache">Nouvelle tâche</label>
+      <div class="ligne-ajout">
+        <input type="text" id="nouvelle-tache" maxlength="100" placeholder="Ex. : réviser le JavaScript" autocomplete="off">
+        <button type="submit">Ajouter</button>
+      </div>
+      <p id="erreur" class="erreur" role="alert"></p>
+    </form>
+
+    <div class="filtres" role="group" aria-label="Filtrer les tâches">
+      <button type="button" data-filtre="toutes" aria-pressed="true">Toutes</button>
+      <button type="button" data-filtre="actives" aria-pressed="false">Actives</button>
+      <button type="button" data-filtre="terminees" aria-pressed="false">Terminées</button>
+    </div>
+
+    <!-- Les tâches sont créées par script.js -->
+    <ul id="liste-taches" class="liste-taches"></ul>
+    <p id="liste-vide" class="liste-vide">Aucune tâche à afficher.</p>
+  </main>
+
+  <footer>
+    <img src="../images/logo-esen.png" alt="Logo de l'ESEN" width="360" height="174">
+    <p>Hamza Abdallah, projet académique</p>
+    <a href="../index.html">Tous mes projets</a>
+  </footer>
+
+</body>
+</html>
